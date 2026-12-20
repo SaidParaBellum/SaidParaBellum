@@ -38,29 +38,23 @@ AI-powered food waste prevention and intelligent inventory management platform.
 
 ---
 
-### GitHub Analytics
+
+---
+
+### Development Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SaidParaBellum&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=SaidParaBellum&theme=transparent&hide_border=true&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideNums=C4B5FD&currStreakNum=C4B5FD&sideLabels=A1A1AA&dates=71717A"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaidParaBellum&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SaidParaBellum&bg_color=0D1117&color=A1A1AA&line=8B5CF6&point=C4B5FD&area=true&area_color=8B5CF6&hide_border=true&hide_title=true"/>
 
-<img width="98%" src="https://streak-stats.demolab.com?user=SaidParaBellum&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA"/>
+<img width="100%" src="https://raw.githubusercontent.com/SaidParaBellum/SaidParaBellum/output/github-snake.svg"/>
 
 </div>
 
 ---
 
-<div align="center">
-
----
-
-### Contribution Activity
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SaidParaBellum/SaidParaBellum/output/github-snake.svg" width="100%" alt="Contribution Snake"/>
-</div>
 
 ---
 
