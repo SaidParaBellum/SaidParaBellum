@@ -54,6 +54,16 @@ AI-powered food waste prevention and intelligent inventory management platform.
 
 <div align="center">
 
+---
+
+### Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SaidParaBellum/SaidParaBellum/output/github-snake.svg" width="100%" alt="Contribution Snake"/>
+</div>
+
+---
+
 **Think bigger. Build better.**
 
 </div>
