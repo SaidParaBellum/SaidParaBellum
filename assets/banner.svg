@@ -1,0 +1,47 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#201334"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="400" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+
+  <g stroke="#8B5CF6" stroke-opacity=".25" fill="none">
+    <path d="M800 0L1200 400"/>
+    <path d="M860 0L1200 340"/>
+    <path d="M920 0L1200 280"/>
+    <path d="M980 0L1200 220"/>
+    <path d="M1040 0L1200 160"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="65" font-size="18" fill="#A78BFA" letter-spacing="6">
+      DESIGN. BUILD. INNOVATE.
+    </text>
+
+    <text x="60" y="190" font-size="100" font-weight="800" fill="#FAFAFA" letter-spacing="5">
+      SAID
+    </text>
+
+    <text x="65" y="255" font-size="52" font-weight="600" fill="url(#accent)" letter-spacing="10">
+      PARABELLUM
+    </text>
+
+    <rect x="65" y="290" width="100" height="4" fill="#8B5CF6"/>
+
+    <text x="65" y="345" font-size="20" fill="#A1A1AA" letter-spacing="4">
+      TECHNOLOGY / BUSINESS / AI
+    </text>
+  </g>
+</svg>
